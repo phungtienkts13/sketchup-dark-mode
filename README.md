@@ -23,3 +23,11 @@ Full **7-day free trial** included ($12 lifetime license if you want to keep it)
 3. Pick the `.rbz` file and restart SketchUp.
 
 Works on **SketchUp 2023–2027** (Windows 64-bit). Questions or bugs: **phungtien.kts@gmail.com**.
+
+---
+
+### Full Specs, Previews & More SketchUp Tools
+- **VN Dark Mode Pro Page (Screenshots & Specs):** [phungtienkts13.github.io/plugins/vn-dark-mode-pro/](https://phungtienkts13.github.io/plugins/vn-dark-mode-pro/)
+- **NEW — VN Surface Pro (7-Day Free Trial):** [phungtienkts13.github.io/plugins/vn-surface-pro](https://phungtienkts13.github.io/plugins/vn-surface-pro/)
+- **8 Free Standalone SketchUp Plugins ($0+):** [phungtienkts13.github.io/free-sketchup-plugins](https://phungtienkts13.github.io/free-sketchup-plugins/)
+- **Complete 17-Plugin Catalog:** [phungtienkts13.github.io](https://phungtienkts13.github.io/)
